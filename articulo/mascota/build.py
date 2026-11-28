@@ -1,4 +1,6 @@
-import sys; sys.path.insert(0, r"C:\Users\sevas\repos\pixel-art-studio\scripts")
+import os, sys
+# pixelstudio.py viene de la skill pixel-art-studio: indica su carpeta con la variable PIXELSTUDIO
+sys.path.insert(0, os.environ.get("PIXELSTUDIO", "pixel-art-studio/scripts"))
 from pixelstudio import Sprite
 
 OUT = "#0d0d14"                                   # contorno casi negro
