@@ -16,3 +16,9 @@ articulo/pdf/*.xdv
 articulo/pdf/generado/
 articulo/animaciones/media/
 NOTAS.md
+# borradores y archivos de trabajo (se quedan en local)
+articulo/PLAN.md
+articulo/mascota/chk*.png
+articulo/mascota/hoja*.png
+articulo/mascota/mascota.html
+articulo/mascota/*_x10.png
