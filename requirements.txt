@@ -1,0 +1,9 @@
+# PyTorch con CUDA se instala aparte: https://pytorch.org/get-started/locally/
+torch>=2.5
+numpy
+matplotlib
+jupyter
+datasets
+tqdm
+tiktoken
+huggingface-hub<2.0

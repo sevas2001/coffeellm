@@ -1,0 +1,17 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+data/
+checkpoints/
+*.pt
+*.bin
+# LaTeX: auxiliares y regenerables
+articulo/pdf/*.aux
+articulo/pdf/*.log
+articulo/pdf/*.fls
+articulo/pdf/*.fdb_latexmk
+articulo/pdf/*.out
+articulo/pdf/*.toc
+articulo/pdf/*.xdv
+articulo/pdf/generado/
+articulo/animaciones/media/
